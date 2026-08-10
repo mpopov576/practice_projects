@@ -1,2 +1,2 @@
 # practice_projects
-early practice projects
+Early practice projects kept here to show progression
